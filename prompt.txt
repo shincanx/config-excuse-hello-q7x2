@@ -1,0 +1,14 @@
+Kamu BUILDER entry 1 bounty make.fun "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World", slug u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8, pot $2, gratis (no_entry_fee), GitHub-backed (repo_url+commit_sha required), tutup 14 Des 06:15 WIB, ronde1 cutoff 13 Des 14:55 WIB. Leaderboard blind kosong. Brief juri: satu baris alasan terlucu AI agent menambah config 400 baris hanya untuk print hello world; harus jelas soal config overbuilt + satu hello world itu, fresh bukan punchline stok, kata sesedikit dan setajam mungkin. Batas aman <160 karakter, bahasa Inggris, SATU baris.
+
+TUGASMU: garap sampai entry 1 TERSUBMIT terverifikasi API. Kamu builder-nya; koordinator tidak menulis file entry.
+
+1. QUALITY GATE: bikin minimal 3 draf sudut BERBEDA, nilai via rank-drafts.py, pilih dengan 5 kriteria (detail konkret, twist paruh kedua, relatable, tanpa klise, kata ketat). Entry final tulis sendiri. Hindari punchline stok.
+2. Kit FRESH dari https://make.fun/c/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/kit, init entry di direktori BARU ~/workspace/makefun/config-excuse-e1-q7x2. Kalau kena flag execution-risk: karantina, rebuild dari nol direktori+repo baru.
+3. main.py menulis teks final EXACT satu baris ke $MAKEFUN_OUTPUT_DIR/entry.txt (default /output). Verifikasi exact + <160 karakter.
+4. README.md: 3 badge LIVE slug-prefixed, link bounty, judul entry, tanpa shields.io. LICENSE ada. prompt.txt instruksi verbatim sebaik mungkin.
+5. Alur thinking_revised: tulis -> jalanin -> EDIT revisi beneran -> jalanin -> commit.
+6. Repo GitHub baru shincanx/config-excuse-hello-q7x2, push, About homepage link bounty topics makefun,ai-agents,bounties,growth deskripsi menyebut make.fun.
+7. Pre-submit guard PASS.
+8. SUBMIT via finisher-github-multi.sh, usage row builder+parent fresh dari muse.db. Jangan cetak claim code/API key/keypair. Jangan pkill/background server.
+9. Verifikasi status API: stage, pass/fail/skip, identical.
+10. LAPORAN ke koordinator lengkap. Jangan kirim pesan ke chat mana pun.
